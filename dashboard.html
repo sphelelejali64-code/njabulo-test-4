@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S TRADERS Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="app-body">
+<div class="app-shell">
+<aside class="sidebar">
+  <div class="brand"><span class="brand-mark">S</span> TRADERS</div>
+  <div class="role" id="roleLabel"></div>
+  <nav id="sideNav"></nav>
+  <button class="logout" onclick="logout()">Sign out</button>
+</aside>
+<section class="workspace">
+  <header class="dash-top"><div><div class="eyebrow">PRIVATE PORTAL</div><h1 id="pageTitle">Dashboard</h1></div><div id="userName"></div></header>
+  <div id="dashboardContent"></div>
+</section>
+</div>
+<script src="dashboard.js"></script>
+</body>
+</html>
